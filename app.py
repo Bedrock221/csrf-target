@@ -5,7 +5,7 @@ app = Flask(__name__)
 
 # This allows the attacker site to send requests to this server with cookies
 # REPLACE the URL below with your actual Attacker Render URL once you have it
-CORS(app, supports_credentials=True, origins=["https://csrf-attacker-lab.onrender.com"])
+CORS(app, supports_credentials=True, origins=["https://csrf-attacker-3.onrender.com"])
 
 @app.route('/')
 def login():
